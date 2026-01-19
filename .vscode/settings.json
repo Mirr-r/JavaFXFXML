@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "C:/java/javafx-sdk-17.0.17/lib/*.jar",
+        "c:\\Users\\mirza\\Downloads\\postgresql-42.7.9.jar"
+    ]
+}   
